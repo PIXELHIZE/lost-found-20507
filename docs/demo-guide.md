@@ -80,5 +80,5 @@ npm test
 - 학교 컴퓨터에서 위의 실행 순서대로 열리는지 확인합니다.
 - `server/.env`, `node_modules`, 개인 자료가 GitHub에 포함되지 않았는지 확인합니다.
 - GitHub에 소스코드와 `package-lock.json`, `.env.example`, DB 초기화 코드, README가 올라갔는지 확인합니다.
-- `docs/submission-comment.txt`의 `REPOSITORY_URL`을 실제 저장소 주소로 바꿔 비공개 댓글 내용을 준비합니다.
+- `docs/submission-comment.txt`의 학번·이름과 저장소 주소가 올바른지 확인합니다.
 - 클래스룸 과제에 학번·이름과 저장소 주소를 비공개 댓글로 남깁니다.

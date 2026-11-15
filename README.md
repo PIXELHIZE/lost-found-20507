@@ -119,4 +119,4 @@ docs/submission-comment.txt  비공개 댓글 초안
 scripts/                개발 실행·제출 압축 도구
 ```
 
-제출할 때는 [비공개 댓글 초안](docs/submission-comment.txt)의 `REPOSITORY_URL`을 실제 GitHub 저장소 주소로 바꿉니다. 소스코드를 GitHub에 올린 뒤 클래스룸 과제의 비공개 댓글에 학번·이름과 저장소 주소를 남기면 됩니다.
+GitHub 저장소는 [PIXELHIZE/lost-found-20507](https://github.com/PIXELHIZE/lost-found-20507)입니다. 학번·이름과 저장소 주소를 포함한 [비공개 댓글 내용](docs/submission-comment.txt)을 제공합니다.
