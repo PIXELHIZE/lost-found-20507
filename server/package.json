@@ -1,0 +1,20 @@
+{
+  "name": "@lostfound/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:init": "node src/setup.js",
+    "db:seed": "node src/seed.js",
+    "test": "node --test --test-concurrency=1 test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "cookie-parser": "1.4.7",
+    "dotenv": "17.4.2",
+    "express": "5.3.0",
+    "mysql2": "3.24.6"
+  }
+}
