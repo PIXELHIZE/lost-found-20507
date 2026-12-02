@@ -4,21 +4,21 @@
   "private": true,
   "type": "module",
   "workspaces": [
-    "client",
-    "server"
+    "Client",
+    "Server"
   ],
   "engines": {
     "node": ">=22.12"
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "dev:client": "npm run dev -w client",
-    "dev:server": "npm run dev -w server",
-    "build": "npm run build -w client",
-    "start": "npm run start -w server",
-    "db:init": "npm run db:init -w server",
-    "db:seed": "npm run db:seed -w server",
-    "test": "npm run test -w server",
+    "dev:client": "npm run dev -w Client",
+    "dev:server": "npm run dev -w Server",
+    "build": "npm run build -w Client",
+    "start": "npm run start -w Server",
+    "db:init": "npm run db:init -w Server",
+    "db:seed": "npm run db:seed -w Server",
+    "test": "npm run test -w Server",
     "package": "node scripts/package.mjs"
   }
 }

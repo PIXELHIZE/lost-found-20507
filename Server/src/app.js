@@ -470,9 +470,9 @@ export function createApp() {
   );
 
   const clientDist = fileURLToPath(
-    new URL("../../client/dist/", import.meta.url),
+    new URL("../../Client/dist/", import.meta.url),
   );
-  if (existsSync(new URL("../../client/dist/index.html", import.meta.url))) {
+  if (existsSync(new URL("../../Client/dist/index.html", import.meta.url))) {
     app.use(express.static(clientDist));
     app.get("/{*path}", (_req, res) => res.sendFile(`${clientDist}index.html`));
   } else {

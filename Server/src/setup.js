@@ -14,7 +14,7 @@ export async function initializeDatabase() {
     );
     await connection.changeUser({ database: config.database });
     const schema = await readFile(
-      new URL("../../database/schema.sql", import.meta.url),
+      new URL("../database/schema.sql", import.meta.url),
       "utf8",
     );
     // schema.sql is a tracked, trusted source file; no multi-statement setting is enabled.

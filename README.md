@@ -47,13 +47,13 @@ Windows에서는 MySQL 실행과 접속 설정을 확인한 뒤 루트의 `start
 
 ```bat
 npm ci
-copy server\.env.example server\.env
+copy Server\.env.example Server\.env
 npm run db:init
 npm run build
 npm start
 ```
 
-`server/.env`의 MySQL 접속 정보를 학교 컴퓨터에 맞게 수정한 뒤 `db:init`을 실행하세요. 기본 예시는 로컬 MySQL의 3306 포트, `root` 사용자, 빈 비밀번호를 가정합니다. 비밀번호가 설정되어 있다면 해당 값을 입력해야 합니다. `.env`는 Git에 올리지 않습니다.
+`Server/.env`의 MySQL 접속 정보를 학교 컴퓨터에 맞게 수정한 뒤 `db:init`을 실행하세요. 기본 예시는 로컬 MySQL의 3306 포트, `root` 사용자, 빈 비밀번호를 가정합니다. 비밀번호가 설정되어 있다면 해당 값을 입력해야 합니다. `.env`는 Git에 올리지 않습니다.
 
 ```dotenv
 DB_HOST=127.0.0.1
@@ -71,7 +71,7 @@ COOKIE_SECURE=false
 macOS·Linux에서는 복사 명령을 다음과 같이 바꿉니다.
 
 ```sh
-cp server/.env.example server/.env
+cp Server/.env.example Server/.env
 ```
 
 시연용 데이터가 필요하면 초기화 이후 아래 명령을 추가로 실행합니다. 직접 회원가입해서 평가할 때는 생략해도 됩니다.
@@ -90,7 +90,7 @@ npm run dev
 
 개발할 때는 이 명령으로 React 개발 서버와 Express를 실행하고 http://127.0.0.1:5179 에 접속합니다. 평가할 때는 위의 `build`와 `start` 순서를 사용하면 됩니다.
 
-통합 테스트는 실제 MySQL을 사용합니다. MySQL과 `server/.env`의 접속 설정을 준비한 뒤 실행합니다.
+통합 테스트는 실제 MySQL을 사용합니다. MySQL과 `Server/.env`의 접속 설정을 준비한 뒤 실행합니다.
 
 ```sh
 npm test
@@ -109,10 +109,10 @@ npm test
 ## 파일 구성
 
 ```text
-client/                 React 화면
-server/src/             Express API와 DB 초기화·시연 데이터
-server/test/            MySQL 통합 테스트
-database/               데이터베이스 설계와 SQL
+Client/                 React 화면
+Server/src/             Express API와 DB 초기화·시연 데이터
+Server/test/            MySQL 통합 테스트
+Server/database/        데이터베이스 설계와 SQL
 docs/requirements.md    과제 조건과 구현 범위
 docs/demo-guide.md      학교 실행·평가 순서
 docs/submission-comment.txt  비공개 댓글 초안

@@ -7,8 +7,8 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-if not exist "server\.env" copy "server\.env.example" "server\.env" >nul
-echo Start the school MySQL server first. Check server\.env if connection fails.
+if not exist "Server\.env" copy "Server\.env.example" "Server\.env" >nul
+echo Start the school MySQL server first. Check Server\.env if connection fails.
 call npm.cmd ci
 if errorlevel 1 goto failed
 call npm.cmd run db:init
